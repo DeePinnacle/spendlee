@@ -120,9 +120,9 @@ export function ProductShowcaseSection() {
             </ShowcaseFrame>
           </div>
 
-          <p className="mt-5 text-right text-[11px] font-medium text-muted-foreground">
+          {/* <p className="mt-5 text-right text-[11px] font-medium text-muted-foreground">
             Product previews · Example data for illustration
-          </p>
+          </p> */}
         </div>
       </section>
     </MotionConfig>

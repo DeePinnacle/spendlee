@@ -153,9 +153,9 @@ export function FinancialInsightsSection() {
             </ol>
           </div>
 
-          <p className="mt-5 text-right text-[12px] font-medium text-muted-foreground">
+          {/* <p className="mt-5 text-right text-[12px] font-medium text-muted-foreground">
             Phone preview · Example data for illustration
-          </p>
+          </p> */}
         </div>
       </section>
     </MotionConfig>
