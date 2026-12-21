@@ -105,13 +105,13 @@ export function HeroSection() {
 
           <div className="flex items-center gap-3">
             <Link
-              href="#login"
+              href="/auth"
               className="hidden text-[14px] font-semibold text-foreground transition-colors hover:text-primary sm:inline-flex"
             >
               Log in
             </Link>
             <Link
-              href="#get-started"
+              href="/auth/sign-up"
               className="hidden h-11 items-center gap-2 rounded-full bg-primary px-5 text-[14px] font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 lg:inline-flex"
             >
               Get started
@@ -228,7 +228,7 @@ export function HeroSection() {
                   </p>
                   <div className='flex flex-row gap-4 sm:flex-row'>
                     <Link
-                      href="#get-started"
+                      href="/auth"
                       onClick={() => setIsMenuOpen(false)}
                       className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-5 text-[14px] font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                     >
@@ -236,7 +236,7 @@ export function HeroSection() {
                       <ArrowRight aria-hidden="true" size={16} />
                     </Link>
                     <Link
-                      href="#get-started"
+                      href="/auth/sign-up"
                       onClick={() => setIsMenuOpen(false)}
                       className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-5 text-[14px] font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                     >
@@ -275,7 +275,7 @@ export function HeroSection() {
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <Link
-                href="#get-started"
+                href="/auth/sign-up"
                 className="group inline-flex h-14 items-center gap-3 rounded-full bg-primary px-7 text-[15px] font-semibold text-primary-foreground transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
                 Start for free
