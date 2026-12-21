@@ -319,17 +319,6 @@ export function HeroSection() {
           </div>
         </main>
 
-        <footer className="relative z-10 mt-auto h-[72px] shrink-0 border-t border-border/80 bg-background/75">
-          <div className="mx-auto flex h-full max-w-[1280px] items-center justify-between px-6 text-[12px] lg:px-8">
-            <p className="font-medium text-muted-foreground">
-              Built for a better relationship with money.
-            </p>
-            <p className="flex items-center gap-2 font-semibold text-muted-foreground">
-              <span className="size-2 rounded-full bg-success" />
-              Your finances, in sync
-            </p>
-          </div>
-        </footer>
       </section>
     </MotionConfig>
   );
